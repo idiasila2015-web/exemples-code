@@ -1,0 +1,33 @@
+Triplets chargés : 40
+
+== Auteurs SANS raisonneur ==
+------------
+| personne |
+============
+------------
+
+== Auteurs AVEC raisonneur ==
+------------
+| personne |
+============
+| :Lina    |
+| :Nadia   |
+------------
+
+== Lecteurs AVEC raisonneur ==
+------------
+| personne |
+============
+| :Karim   |
+| :Lina    |
+------------
+
+== Livres (Roman est une sous-classe de Livre) ==
+-------------
+| livre     |
+=============
+| :LeVoyage |
+| :Poemes   |
+-------------
+
+Ontologie cohérente : true

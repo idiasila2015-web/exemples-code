@@ -1,0 +1,35 @@
+# Petite ontologie d'exemple (données fictives) - Mondo Facto
+@prefix :     <http://exemple.org/bibliotheque#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://exemple.org/bibliotheque> a owl:Ontology .
+
+# --- Classes ---
+:Personne a owl:Class .
+:Livre    a owl:Class .
+:Roman    a owl:Class ; rdfs:subClassOf :Livre .
+
+# --- Propriétés ---
+:aEcrit    a owl:ObjectProperty ; rdfs:domain :Personne ; rdfs:range :Livre .
+:aEmprunte a owl:ObjectProperty ; rdfs:domain :Personne ; rdfs:range :Livre .
+
+# --- Classes définies : le raisonneur les remplit tout seul ---
+# Un Auteur est une Personne qui a écrit au moins un Livre.
+:Auteur a owl:Class ;
+    owl:equivalentClass [ owl:intersectionOf ( :Personne
+        [ a owl:Restriction ; owl:onProperty :aEcrit ; owl:someValuesFrom :Livre ] ) ] .
+
+# Un Lecteur est une Personne qui a emprunté au moins un Livre.
+:Lecteur a owl:Class ;
+    owl:equivalentClass [ owl:intersectionOf ( :Personne
+        [ a owl:Restriction ; owl:onProperty :aEmprunte ; owl:someValuesFrom :Livre ] ) ] .
+
+# --- Individus (fictifs) ---
+:LeVoyage a :Roman .
+:Poemes   a :Livre .
+
+:Nadia a :Personne ; :aEcrit :LeVoyage .
+:Karim a :Personne ; :aEmprunte :LeVoyage .
+:Lina  a :Personne ; :aEcrit :Poemes ; :aEmprunte :LeVoyage .

@@ -1,0 +1,14 @@
+# Exemples de code — Mondo Facto
+
+Exemples **complets, testés et commentés** qui accompagnent les tutoriels vidéo de la chaîne YouTube **Mondo Tutos**
+et les articles du blog **Mondo Facto** (https://mondo-facto.blogspot.com).
+
+Chaque dossier contient le code, les données d'exemple (toujours fictives), un `README.md` et la sortie attendue.
+
+| Langage | Exemple | Ce qu'on apprend |
+|---|---|---|
+| Java | [jena-ontologie-sparql](java/jena-ontologie-sparql) | Apache Jena : charger une ontologie OWL, requêtes SPARQL, raisonneur |
+
+**Télécharger :** bouton vert « Code » → « Download ZIP », ou `git clone`.
+
+Licence MIT : réutilisez librement, y compris dans vos projets et mémoires.
