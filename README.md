@@ -7,7 +7,7 @@ Chaque dossier contient le code, les données d'exemple (toujours fictives), un 
 
 | Langage | Exemple | Ce qu'on apprend |
 |---|---|---|
-| Java | [jena-ontologie-sparql](java/jena-ontologie-sparql) | Apache Jena : charger une ontologie OWL, requêtes SPARQL, raisonneur |
+| Java | [jena-ontologie-sparql](java/jena-ontologie-sparql) | Apache Jena : charger une ontologie OWL, requêtes SPARQL, raisonneur — [vidéo](https://youtu.be/m4aQhf1eE98) |
 
 **Télécharger :** bouton vert « Code » → « Download ZIP », ou `git clone`.
 

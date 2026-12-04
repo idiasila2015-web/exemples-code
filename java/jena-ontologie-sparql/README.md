@@ -30,4 +30,6 @@ puis indiquez son dossier dans `JENA_HOME` et lancez `lancer.bat` (Windows) ou `
 4. `:LeVoyage` est un `Roman`, donc aussi un `Livre` (sous-classe).
 5. `validate()` confirme que l'ontologie est cohérente.
 
-Données fictives. Code libre (licence MIT). Tutoriel et vidéo : blog Mondo Facto et chaîne YouTube Mondo Tutos.
+**Vidéo (2 min 19) :** https://youtu.be/m4aQhf1eE98
+
+Données fictives. Code libre (licence MIT). Tutoriel écrit : blog Mondo Facto (https://mondo-facto.blogspot.com).
