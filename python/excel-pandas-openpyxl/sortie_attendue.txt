@@ -1,0 +1,23 @@
+12 lignes lues, colonnes : ['Date', 'Produit', 'Catégorie', 'Quantité', 'Prix unitaire']
+      Date    Produit Catégorie  Quantité  Prix unitaire
+2026-11-02  Cahier A4    Papier        12            2.5
+2026-11-02 Stylo bleu  Écriture        30            0.8
+2026-11-05   Classeur Rangement         6            4.2
+
+Total par produit :
+       Produit  Quantité  Montant
+     Cahier A4        39     97.5
+Ramette 500 f.        13     76.7
+      Classeur        16     67.2
+    Stylo bleu        55     44.0
+    Surligneur        24     31.2
+Pochettes x100         4     26.0
+
+Total par catégorie :
+Catégorie  Montant
+   Papier    174.2
+Rangement     93.2
+ Écriture     75.2
+
+Chiffre d'affaires total : 342.60 €
+Fichier écrit : resultats/synthese.xlsx (feuilles : Détail, Par produit, Par catégorie)
