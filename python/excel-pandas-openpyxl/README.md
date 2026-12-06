@@ -37,4 +37,6 @@ et **Par catégorie**.
 Pièges courants : `ModuleNotFoundError: openpyxl` (pandas a besoin d'openpyxl pour les .xlsx), fichier ouvert dans Excel
 pendant l'écriture (`PermissionError`), et `index=False` oublié (colonne 0, 1, 2… en trop).
 
+**Vidéo :** https://youtu.be/GiZULF5Dvhs
+
 Données fictives. Code libre (licence MIT). Tutoriel écrit : blog Mondo Facto (https://mondo-facto.blogspot.com).

@@ -8,7 +8,7 @@ Chaque dossier contient le code, les données d'exemple (toujours fictives), un 
 | Langage | Exemple | Ce qu'on apprend |
 |---|---|---|
 | Java | [jena-ontologie-sparql](java/jena-ontologie-sparql) | Apache Jena : charger une ontologie OWL, requêtes SPARQL, raisonneur — [vidéo](https://youtu.be/m4aQhf1eE98) |
-| Python | [excel-pandas-openpyxl](python/excel-pandas-openpyxl) | Lire et écrire un fichier Excel : pandas (read_excel, groupby, plusieurs feuilles) + openpyxl (mise en forme, formule) |
+| Python | [excel-pandas-openpyxl](python/excel-pandas-openpyxl) | Lire et écrire un fichier Excel : pandas (read_excel, groupby, plusieurs feuilles) + openpyxl (mise en forme, formule) — [vidéo](https://youtu.be/GiZULF5Dvhs) |
 
 **Télécharger :** bouton vert « Code » → « Download ZIP », ou `git clone`.
 
