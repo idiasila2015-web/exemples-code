@@ -34,7 +34,7 @@ et **Par catégorie**.
 4. `openpyxl.load_workbook` : en-têtes en gras sur fond bleu, largeur des colonnes, format `€`, volets figés,
    et une vraie formule `=SUM(C2:C7)` que Excel recalcule.
 
-Pièges courants : `ModuleNotFoundError: openpyxl` (pandas a besoin d'openpyxl pour les .xlsx), fichier ouvert dans Excel
+Pièges courants : `ImportError: Missing optional dependency 'openpyxl'` (pandas a besoin d'openpyxl pour les .xlsx), fichier ouvert dans Excel
 pendant l'écriture (`PermissionError`), et `index=False` oublié (colonne 0, 1, 2… en trop).
 
 **Vidéo :** https://youtu.be/GiZULF5Dvhs
