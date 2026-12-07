@@ -1,0 +1,16 @@
+Ligne brute     : 03/12/2026;"Dupont; Durand et associés";Lille;Ramette A4;25;4,50
+Split(';')      : 7 morceaux (faux, il en faut 6)
+TextFieldParser : 8 commandes lues, client n°4 = « Dupont; Durand et associés »
+
+Lyon     4 commande(s)      113,40 €
+Lille    1 commande(s)      112,50 €
+Nantes   3 commande(s)       85,30 €
+TOTAL    8 commandes        311,20 €
+
+Écrit : resultats\par_client.csv (5 clients)
+  Client;Ville;Nombre de commandes;Montant total
+  Atelier Lumière;Lyon;2;63,00
+  "Boulangerie ""Le Bon Pain""";Nantes;2;39,30
+  Cabinet Martin & Fils;Lyon;2;50,40
+  "Dupont; Durand et associés";Lille;1;112,50
+  École des Tilleuls;Nantes;1;46,00
