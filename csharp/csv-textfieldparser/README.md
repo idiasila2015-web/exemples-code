@@ -31,3 +31,5 @@ Pièges courants : accents illisibles dans Excel (CSV écrit sans BOM), `FormatE
 (culture anglaise par défaut sur certains PC/serveurs), et colonnes décalées avec `Split`.
 
 Données fictives. Code libre (licence MIT). Tutoriel écrit : blog Mondo Facto (https://mondo-facto.blogspot.com).
+
+**Vidéo :** https://youtu.be/aijjeaHCO04
