@@ -45,3 +45,5 @@ powershell -NoProfile -ExecutionPolicy Bypass -File renommer.ps1
 Documentation officielle : https://learn.microsoft.com/powershell/module/microsoft.powershell.management/rename-item
 
 Données fictives. Code libre (licence MIT). Tutoriel écrit : blog Mondo Facto (https://mondo-facto.blogspot.com).
+
+**Vidéo :** https://youtu.be/fIueVj3dob4
