@@ -1,0 +1,63 @@
+--- Au départ
+  facture avril.pdf
+  facture mars.pdf
+  IMG 0042.jpg
+  notes réunion.txt
+  photo[1].jpeg
+  Vacances été 2026 (1).jpeg
+  Vacances été 2026 (2).jpeg
+
+--- 1. Aperçu : espaces remplacés par _
+  facture avril.pdf  ->  facture_avril.pdf
+  facture mars.pdf  ->  facture_mars.pdf
+  IMG 0042.jpg  ->  IMG_0042.jpg
+  notes réunion.txt  ->  notes_réunion.txt
+  Vacances été 2026 (1).jpeg  ->  Vacances_été_2026_(1).jpeg
+  Vacances été 2026 (2).jpeg  ->  Vacances_été_2026_(2).jpeg
+
+--- 2. Après : espaces remplacés
+  facture_avril.pdf
+  facture_mars.pdf
+  IMG_0042.jpg
+  notes_réunion.txt
+  photo[1].jpeg
+  Vacances_été_2026_(1).jpeg
+  Vacances_été_2026_(2).jpeg
+
+--- 3. Après : .jpeg devient .jpg
+  facture_avril.pdf
+  facture_mars.pdf
+  IMG_0042.jpg
+  notes_réunion.txt
+  photo[1].jpg
+  Vacances_été_2026_(1).jpg
+  Vacances_été_2026_(2).jpg
+
+--- 4. Après : date devant les factures
+  2026-03-31_facture_mars.pdf
+  2026-04-30_facture_avril.pdf
+  IMG_0042.jpg
+  notes_réunion.txt
+  photo[1].jpg
+  Vacances_été_2026_(1).jpg
+  Vacances_été_2026_(2).jpg
+
+--- 5. Après : photos numérotées par date
+  2026-03-31_facture_mars.pdf
+  2026-04-30_facture_avril.pdf
+  notes_réunion.txt
+  Vacances_001.jpg
+  Vacances_002.jpg
+  Vacances_003.jpg
+  Vacances_004.jpg
+
+--- 6. 15 renommages notés dans journal_renommage.csv, annulation...
+--- Après annulation (noms d'origine)
+  facture avril.pdf
+  facture mars.pdf
+  IMG 0042.jpg
+  notes réunion.txt
+  photo[1].jpeg
+  Vacances été 2026 (1).jpeg
+  Vacances été 2026 (2).jpeg
+

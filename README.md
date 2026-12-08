@@ -10,6 +10,7 @@ Chaque dossier contient le code, les données d'exemple (toujours fictives), un 
 | Java | [jena-ontologie-sparql](java/jena-ontologie-sparql) | Apache Jena : charger une ontologie OWL, requêtes SPARQL, raisonneur — [vidéo](https://youtu.be/m4aQhf1eE98) |
 | C# | [csv-textfieldparser](csharp/csv-textfieldparser) | Lire et écrire un CSV (séparateur ;, guillemets, virgule décimale) avec TextFieldParser, sans bibliothèque ; pourquoi Split ne suffit pas — [vidéo](https://youtu.be/aijjeaHCO04) |
 | Python | [excel-pandas-openpyxl](python/excel-pandas-openpyxl) | Lire et écrire un fichier Excel : pandas (read_excel, groupby, plusieurs feuilles) + openpyxl (mise en forme, formule) — [vidéo](https://youtu.be/GiZULF5Dvhs) |
+| PowerShell | [renommer-fichiers-en-masse](powershell/renommer-fichiers-en-masse) | Renommer des fichiers en masse avec Rename-Item : aperçu, espaces, extension, date devant le nom, numérotation, -LiteralPath, annulation par journal CSV |
 
 **Télécharger :** bouton vert « Code » → « Download ZIP », ou `git clone`.
 
