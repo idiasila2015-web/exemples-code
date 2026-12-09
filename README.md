@@ -11,6 +11,7 @@ Chaque dossier contient le code, les données d'exemple (toujours fictives), un 
 | C# | [csv-textfieldparser](csharp/csv-textfieldparser) | Lire et écrire un CSV (séparateur ;, guillemets, virgule décimale) avec TextFieldParser, sans bibliothèque ; pourquoi Split ne suffit pas — [vidéo](https://youtu.be/aijjeaHCO04) |
 | Python | [excel-pandas-openpyxl](python/excel-pandas-openpyxl) | Lire et écrire un fichier Excel : pandas (read_excel, groupby, plusieurs feuilles) + openpyxl (mise en forme, formule) — [vidéo](https://youtu.be/GiZULF5Dvhs) |
 | PowerShell | [renommer-fichiers-en-masse](powershell/renommer-fichiers-en-masse) | Renommer des fichiers en masse avec Rename-Item : aperçu, espaces, extension, date devant le nom, numérotation, -LiteralPath, annulation par journal CSV — [vidéo](https://youtu.be/fIueVj3dob4) |
+| SQL Server | [sqlserver-supprimer-doublons](sql/sqlserver-supprimer-doublons) | Supprimer les doublons en gardant une ligne : GROUP BY/HAVING, ROW_NUMBER + CTE, aperçu, transaction contrôlée, index UNIQUE, lignes identiques sans clé |
 
 **Télécharger :** bouton vert « Code » → « Download ZIP », ou `git clone`.
 

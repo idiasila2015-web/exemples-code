@@ -1,0 +1,42 @@
+--- 0. La table au départ (8 lignes)
+Id Nom Email Inscription
+-- --- ----- -----------
+1 Lina Exemple lina@exemple.test 2025-01-10
+2 Karim Fictif karim@exemple.test 2025-02-03
+3 Lina Exemple lina@exemple.test 2025-03-15
+4 Sami Modèle sami@exemple.test 2025-03-20
+5 Karim Fictif KARIM@exemple.test 2025-04-01
+6 Lina Exemple lina@exemple.test 2025-05-30
+7 Nora Test nora@exemple.test 2025-06-12
+8 Sami Modèle   sami@exemple.test 2025-07-08
+--- 1. Les e-mails en double (GROUP BY / HAVING)
+Email Nb
+----- --
+karim@exemple.test 2
+lina@exemple.test 3
+--- 2. Aperçu : les lignes qui seraient supprimées (n > 1)
+Id Nom Email Inscription n
+-- --- ----- ----------- -
+3 Lina Exemple lina@exemple.test 2025-03-15 2
+5 Karim Fictif KARIM@exemple.test 2025-04-01 2
+6 Lina Exemple lina@exemple.test 2025-05-30 3
+8 Sami Modèle   sami@exemple.test 2025-07-08 2
+--- 3. Suppression dans une transaction
+Lignes supprimées : 4
+Contrôle OK : validé (COMMIT).
+--- 4. La table après (1 ligne par e-mail, la plus ancienne gardée)
+Id Nom Email Inscription
+-- --- ----- -----------
+1 Lina Exemple lina@exemple.test 2025-01-10
+2 Karim Fictif karim@exemple.test 2025-02-03
+4 Sami Modèle sami@exemple.test 2025-03-20
+7 Nora Test nora@exemple.test 2025-06-12
+--- 5. Index UNIQUE créé : un nouveau doublon est refusé
+Refusé, erreur 2601 (clé en double)
+--- 6. Lignes identiques sans clé : 3 supprimées, il en reste :
+Ticket Article Qte
+------ ------- ---
+101 Stylo 2
+102 Cahier 1
+103 Gomme 5
+--- Fin (tables de démonstration supprimées)
