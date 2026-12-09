@@ -32,4 +32,4 @@ puis indiquez son dossier dans `JENA_HOME` et lancez `lancer.bat` (Windows) ou `
 
 **Vidéo (2 min 19) :** https://youtu.be/m4aQhf1eE98
 
-Données fictives. Code libre (licence MIT). Tutoriel écrit : blog Mondo Facto (https://mondo-facto.blogspot.com).
+Données fictives. Code libre (licence MIT). **Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/apache-jena-en-java-charger-une.html

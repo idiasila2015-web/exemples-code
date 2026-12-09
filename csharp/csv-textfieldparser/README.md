@@ -30,6 +30,6 @@ Installez le SDK .NET 9 depuis https://dotnet.microsoft.com/download, puis doubl
 Pièges courants : accents illisibles dans Excel (CSV écrit sans BOM), `FormatException` sur `"4,50"`
 (culture anglaise par défaut sur certains PC/serveurs), et colonnes décalées avec `Split`.
 
-Données fictives. Code libre (licence MIT). Tutoriel écrit : blog Mondo Facto (https://mondo-facto.blogspot.com).
+Données fictives. Code libre (licence MIT). **Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/c-lire-et-ecrire-un-fichier-csv-sans.html
 
 **Vidéo :** https://youtu.be/aijjeaHCO04

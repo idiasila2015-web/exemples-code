@@ -39,4 +39,4 @@ pendant l'écriture (`PermissionError`), et `index=False` oublié (colonne 0, 1,
 
 **Vidéo :** https://youtu.be/GiZULF5Dvhs
 
-Données fictives. Code libre (licence MIT). Tutoriel écrit : blog Mondo Facto (https://mondo-facto.blogspot.com).
+Données fictives. Code libre (licence MIT). **Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/python-lire-et-ecrire-un-fichier-excel.html
