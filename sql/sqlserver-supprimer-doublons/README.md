@@ -42,3 +42,5 @@ Documentation officielle : https://learn.microsoft.com/fr-fr/sql/t-sql/functions
 et https://learn.microsoft.com/fr-fr/troubleshoot/sql/database-design/remove-duplicate-rows-sql-server-tab
 
 Données fictives. Code libre (licence MIT). Tutoriel écrit : blog Mondo Facto (https://mondo-facto.blogspot.com).
+
+**Vidéo :** https://youtu.be/k82Jrzd06jI
