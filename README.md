@@ -12,6 +12,7 @@ Chaque dossier contient le code, les données d'exemple (toujours fictives), un 
 | Python | [excel-pandas-openpyxl](python/excel-pandas-openpyxl) | Lire et écrire un fichier Excel : pandas (read_excel, groupby, plusieurs feuilles) + openpyxl (mise en forme, formule) — [vidéo](https://youtu.be/GiZULF5Dvhs) |
 | PowerShell | [renommer-fichiers-en-masse](powershell/renommer-fichiers-en-masse) | Renommer des fichiers en masse avec Rename-Item : aperçu, espaces, extension, date devant le nom, numérotation, -LiteralPath, annulation par journal CSV — [vidéo](https://youtu.be/fIueVj3dob4) |
 | SQL Server | [sqlserver-supprimer-doublons](sql/sqlserver-supprimer-doublons) | Supprimer les doublons en gardant une ligne : GROUP BY/HAVING, ROW_NUMBER + CTE, aperçu, transaction contrôlée, index UNIQUE, lignes identiques sans clé — [vidéo](https://youtu.be/k82Jrzd06jI) |
+| Java | [comparer-chaines-equals](java/comparer-chaines-equals) | Comparer deux chaînes : `==` ou `equals` ? Majuscules, `null`, espaces, tri avec accents (Collator), piège des Integer — [vidéo](https://youtu.be/Zk1izlUQwms) |
 
 **Télécharger :** bouton vert « Code » → « Download ZIP », ou `git clone`.
 

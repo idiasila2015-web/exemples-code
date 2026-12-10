@@ -41,6 +41,6 @@ lancez-le dans une base de test (`lancer.bat` utilise `tempdb`).
 Documentation officielle : https://learn.microsoft.com/fr-fr/sql/t-sql/functions/row-number-transact-sql
 et https://learn.microsoft.com/fr-fr/troubleshoot/sql/database-design/remove-duplicate-rows-sql-server-tab
 
-Données fictives. Code libre (licence MIT). Tutoriel écrit : blog Mondo Facto (https://mondo-facto.blogspot.com).
+Données fictives. Code libre (licence MIT). **Tutoriel écrit pas à pas :** https://mondo-facto.blogspot.com/2026/12/sql-server-supprimer-les-doublons-en.html
 
 **Vidéo :** https://youtu.be/k82Jrzd06jI

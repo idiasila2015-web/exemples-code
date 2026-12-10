@@ -1,0 +1,25 @@
+--- 1. Le piège du ==
+saisi == attendu         : false
+litteral == attendu      : true
+saisi.equals(attendu)    : true
+--- 2. equals dans un if
+Ville reconnue
+Ce n'est pas Paris
+--- 3. Majuscules
+OUI equals oui           : false
+OUI equalsIgnoreCase oui : true
+--- 4. Valeur null
+reponse.equals("oui")    : NullPointerException
+"oui".equals(reponse)    : false
+Objects.equals(a, b)     : false
+--- 5. Espaces invisibles
+sans strip               : false
+avec strip               : true
+--- 6. Ordre alphabétique
+abricot compareTo banane : -1
+sort simple              : Banane, abricot, zèbre, école
+sort avec Collator       : abricot, Banane, école, zèbre
+--- 7. Le même piège avec Integer
+127 == 127               : true
+128 == 128               : false
+128 equals 128           : true
