@@ -24,4 +24,6 @@ d'Excel ou de Windows, et comment le lire sans perdre les accents.
 6. Une fonction qui essaie UTF-8 puis cp1252.
 7. Écrire un CSV qu'Excel ouvre avec les bons accents.
 
+**Vidéo (1 min 31) :** https://youtu.be/PWp5vsFYYn8
+
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
