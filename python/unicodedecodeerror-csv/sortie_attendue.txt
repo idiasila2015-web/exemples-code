@@ -1,0 +1,28 @@
+--- 1. L'erreur ---
+UnicodeDecodeError : 'utf-8' codec can't decode byte 0xe9 in position 18: invalid continuation byte
+
+--- 2. La cause ---
+é en cp1252  : e9
+é en utf-8   : c3 a9
+
+--- 3. La solution ---
+Café Zoé | Orléans | 12 €
+Cœur d'été | Nîmes | 8 €
+
+--- 4. Le BOM invisible ---
+utf-8     : '\ufeffnom'
+utf-8-sig : 'nom'
+
+--- 5. Les fausses solutions ---
+errors='ignore'   : Caf Zo;Orlans;12 
+errors='replace'  : 'Caf\ufffd Zo\ufffd;Orl\ufffdans;12 \ufffd'
+UTF-8 lu en cp1252 : CafÃ© ZoÃ©;OrlÃ©ans;12 â‚¬
+
+--- 6. Lecture automatique ---
+windows.csv   -> cp1252    : Café Zoé;Orléans;12 €
+utf8.csv      -> utf-8-sig : Café Zoé;Orléans;12 €
+utf8_bom.csv  -> utf-8-sig : Café Zoé;Orléans;12 €
+
+--- 7. Écrire pour Excel ---
+Premiers octets : ef bb bf (le BOM)
+

@@ -24,6 +24,8 @@ Exemple complet et testé (Java 21 ; fonctionne dès Java 11), sans aucune bibli
 6. Trier : `compareTo` suit les codes Unicode (« école » après « zèbre »), `Collator` suit l'alphabet français.
 7. Le même piège avec `Integer` : `==` semble marcher jusqu'à 127, puis échoue à 128.
 
+**Tutoriel écrit pas à pas :** https://mondo-facto.blogspot.com/2026/12/java-comparer-deux-chaines-ou-equals-le.html
+
 **Vidéo (1 min 26) :** https://youtu.be/Zk1izlUQwms
 
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
