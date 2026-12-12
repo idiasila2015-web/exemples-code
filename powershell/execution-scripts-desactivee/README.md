@@ -54,3 +54,5 @@ Documentation officielle : https://learn.microsoft.com/fr-fr/powershell/module/m
 et https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.security/set-executionpolicy
 
 Données fictives. Code libre (licence MIT).
+
+**Vidéo :** https://youtu.be/BGHe1rjMVHg
