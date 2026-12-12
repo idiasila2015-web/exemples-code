@@ -1,0 +1,29 @@
+--- 1. Les 5 portées, de la plus forte à la plus faible (valeurs de VOTRE PC)
+  MachinePolicy  Undefined
+  UserPolicy     Undefined
+  Process        Bypass
+  CurrentUser    Undefined
+  LocalMachine   Restricted
+  Stratégie effective ici : Bypass   (lancer.bat a mis Bypass pour cette fenêtre)
+
+--- 2. Restricted (défaut de Windows 10/11 grand public) : AUCUN script .ps1
+  -ExecutionPolicy Restricted   -> BLOQUÉ : UnauthorizedAccess (PSSecurityException)
+  -> c'est l'erreur « l'exécution de scripts est désactivée sur ce système »
+
+--- 3. RemoteSigned : vos scripts locaux passent
+  -ExecutionPolicy RemoteSigned -> Bonjour : le script a bien été exécuté.
+
+--- 4. Un script « téléchargé » (marque Internet) reste bloqué en RemoteSigned
+  Marque lue : [ZoneTransfer] ZoneId=3
+  -ExecutionPolicy RemoteSigned -> BLOQUÉ : UnauthorizedAccess (PSSecurityException)
+
+--- 5. Unblock-File retire la marque (seulement si vous faites confiance au script !)
+  Flux Zone.Identifier restants : 0
+  -ExecutionPolicy RemoteSigned -> Bonjour : le script a bien été exécuté.
+
+--- 6. Bypass : tout passe, pour CE lancement seulement
+  -ExecutionPolicy Bypass       -> Bonjour : le script a bien été exécuté.
+
+--- 7. La correction durable, à taper VOUS-MÊME (ce script ne la fait pas)
+  Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+  -> pour votre compte seulement, sans droits administrateur ; à éviter : Unrestricted / Bypass en LocalMachine

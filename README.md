@@ -14,6 +14,7 @@ Chaque dossier contient le code, les données d'exemple (toujours fictives), un 
 | SQL Server | [sqlserver-supprimer-doublons](sql/sqlserver-supprimer-doublons) | Supprimer les doublons en gardant une ligne : GROUP BY/HAVING, ROW_NUMBER + CTE, aperçu, transaction contrôlée, index UNIQUE, lignes identiques sans clé — [vidéo](https://youtu.be/k82Jrzd06jI) |
 | Java | [comparer-chaines-equals](java/comparer-chaines-equals) | Comparer deux chaînes : `==` ou `equals` ? Majuscules, `null`, espaces, tri avec accents (Collator), piège des Integer — [vidéo](https://youtu.be/Zk1izlUQwms) |
 | Python | [unicodedecodeerror-csv](python/unicodedecodeerror-csv) | Corriger « UnicodeDecodeError » en lisant un CSV : cp1252, utf-8-sig, BOM invisible, fausses solutions, écrire pour Excel — [vidéo](https://youtu.be/PWp5vsFYYn8) |
+| PowerShell | [execution-scripts-desactivee](powershell/execution-scripts-desactivee) | Corriger « l'exécution de scripts est désactivée sur ce système » (npm, tsc, Activate.ps1) : Get-ExecutionPolicy -List, RemoteSigned pour son compte, Unblock-File, Bypass le temps d'un lancement |
 
 **Télécharger :** bouton vert « Code » → « Download ZIP », ou `git clone`.
 
