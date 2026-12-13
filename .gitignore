@@ -4,3 +4,5 @@ target/
 .venv/
 resultats/
 __pycache__/
+bin/
+obj/

@@ -1,0 +1,16 @@
+=== 1. Quatre façons de provoquer l'erreur ===
+A. variable jamais remplie : NullReferenceException à la ligne 20 de Program.cs
+   message de .NET : Object reference not set to an instance of an object.
+B. liste intérieure jamais créée : NullReferenceException à la ligne 27 de Program.cs
+C. recherche sans résultat : NullReferenceException à la ligne 34 de Program.cs
+D. case de tableau vide : NullReferenceException à la ligne 42 de Program.cs
+
+=== 2. Les corrections ===
+1. is null      : aucun livre avec le code ZZZ-999
+2. ?.           : titreVide?.Length vaut null (pas d'erreur)
+3. ?? secours   : (titre inconnu)
+4. ??=          : Lecteur fictif 2 a 1 emprunt(s)
+5. = new()      : Lecteur fictif 3 a 2 emprunt(s)
+
+=== 3. Bonus : un message clair au lieu de NullReferenceException ===
+ArgumentNullException, paramètre « titre » : on sait tout de suite QUOI est null
