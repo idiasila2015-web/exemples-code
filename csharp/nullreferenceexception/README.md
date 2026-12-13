@@ -35,3 +35,5 @@ Langue du message : avec .NET 5 à 9, le message de l'exception est en anglais (
 version française vient du .NET Framework installé en français.
 
 Code libre (licence MIT).
+
+**Vidéo :** https://youtu.be/kpv7VeQ7ATQ
