@@ -50,3 +50,5 @@ https://learn.microsoft.com/fr-fr/sql/t-sql/statements/set-dateformat-transact-s
 https://learn.microsoft.com/fr-fr/sql/t-sql/functions/try-convert-transact-sql
 
 Données fictives. Code libre (licence MIT).
+
+**Vidéo :** https://youtu.be/g_ZR1ju7S6Q
