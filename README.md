@@ -16,6 +16,7 @@ Chaque dossier contient le code, les données d'exemple (toujours fictives), un 
 | Python | [unicodedecodeerror-csv](python/unicodedecodeerror-csv) | Corriger « UnicodeDecodeError » en lisant un CSV : cp1252, utf-8-sig, BOM invisible, fausses solutions, écrire pour Excel — [vidéo](https://youtu.be/PWp5vsFYYn8) |
 | PowerShell | [execution-scripts-desactivee](powershell/execution-scripts-desactivee) | Corriger « l'exécution de scripts est désactivée sur ce système » (npm, tsc, Activate.ps1) : Get-ExecutionPolicy -List, RemoteSigned pour son compte, Unblock-File, Bypass le temps d'un lancement — [vidéo](https://youtu.be/BGHe1rjMVHg) |
 | C# | [nullreferenceexception](csharp/nullreferenceexception) | Corriger « NullReferenceException : la référence d'objet n'est pas définie à une instance d'un objet » : 4 causes (variable, liste intérieure, FirstOrDefault, tableau), ligne fautive, avertissement CS8602, `is null`, `?.`, `??`, `??=`, `= new()`, ThrowIfNull — [vidéo](https://youtu.be/kpv7VeQ7ATQ) |
+| SQL Server | [sqlserver-conversion-date](sql/sqlserver-conversion-date) | Corriger « La conversion d'un type de données varchar en type de données datetime a créé une valeur hors limites » (erreur 242) et l'erreur 241 : langue de la connexion / SET DATEFORMAT, format AAAAMMJJ, CONVERT style 103, TRY_CONVERT, piège de la chaîne vide (1900-01-01) |
 
 **Télécharger :** bouton vert « Code » → « Download ZIP », ou `git clone`.
 

@@ -1,0 +1,37 @@
+--- 0. Données importées : 5 lignes, dates en texte jj/mm/aaaa
+Changed language setting to us_english.
+--- 1. Langue de la connexion : us_english (ordre mdy)
+Erreur 242 : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+'05/12/2026' devient : 2026-05-12  <- 12 mai, sans aucune erreur !
+Le paramètre de langue est passé à Français.
+--- 2. Langue de la connexion : Français (ordre dmy)
+Erreur 242 : La conversion d'un type de données varchar en type de données datetime a créé une valeur hors limites.
+'2026-12-05' en datetime devient : 2026-05-12  <- 12 mai aussi !
+Erreur 241 : Échec de la conversion de la date et/ou de l'heure à partir d'une chaîne de caractères.
+--- 3. Formats sûrs, en français puis en anglais
+Le paramètre de langue est passé à Français.
+fr : '20261205' -> 2026-12-05 | '2026-12-05T00:00:00' -> 2026-12-05
+Changed language setting to us_english.
+en : '20261205' -> 2026-12-05 | '2026-12-05T00:00:00' -> 2026-12-05
+Le paramètre de langue est passé à Français.
+fr : '2026-12-05' en date -> 2026-12-05 | en datetime2 -> 2026-12-05
+Changed language setting to us_english.
+--- 4. CONVERT(date, ..., 103), connexion en us_english
+'25/12/2026' -> 2026-12-25 | '05/12/2026' -> 2026-12-05
+--- 5. Lignes impossibles à convertir (TRY_CONVERT renvoie NULL)
+Piège : TRY_CONVERT(date, '', 103) -> 1900-01-01  <- une case vide devient le 1er janvier 1900
+Id Client DateTexte
+-- ------ ---------
+3 Café Yasmine 31/02/2026
+4 Dépôt Karim demain
+5 Épicerie Lina 
+--- 6. Colonne DateCommande (type date) remplie
+Id Client DateTexte DateCommande Etat
+-- ------ --------- ------------ ----
+1 Atelier Nour 05/12/2026 2026-12-05 ok
+2 Boulangerie Sam 25/12/2026 2026-12-25 ok
+3 Café Yasmine 31/02/2026 NULL à corriger
+4 Dépôt Karim demain NULL à corriger
+5 Épicerie Lina  NULL à corriger
+Changed language setting to us_english.
+--- Fin : table de démonstration supprimée.
