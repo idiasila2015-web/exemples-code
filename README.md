@@ -17,6 +17,7 @@ Chaque dossier contient le code, les données d'exemple (toujours fictives), un 
 | PowerShell | [execution-scripts-desactivee](powershell/execution-scripts-desactivee) | Corriger « l'exécution de scripts est désactivée sur ce système » (npm, tsc, Activate.ps1) : Get-ExecutionPolicy -List, RemoteSigned pour son compte, Unblock-File, Bypass le temps d'un lancement — [vidéo](https://youtu.be/BGHe1rjMVHg) |
 | C# | [nullreferenceexception](csharp/nullreferenceexception) | Corriger « NullReferenceException : la référence d'objet n'est pas définie à une instance d'un objet » : 4 causes (variable, liste intérieure, FirstOrDefault, tableau), ligne fautive, avertissement CS8602, `is null`, `?.`, `??`, `??=`, `= new()`, ThrowIfNull — [vidéo](https://youtu.be/kpv7VeQ7ATQ) |
 | SQL Server | [sqlserver-conversion-date](sql/sqlserver-conversion-date) | Corriger « La conversion d'un type de données varchar en type de données datetime a créé une valeur hors limites » (erreur 242) et l'erreur 241 : langue de la connexion / SET DATEFORMAT, format AAAAMMJJ, CONVERT style 103, TRY_CONVERT, piège de la chaîne vide (1900-01-01) — [vidéo](https://youtu.be/g_ZR1ju7S6Q) |
+| Java | [exception-in-thread-main](java/exception-in-thread-main) | Comprendre et corriger « Exception in thread "main" » : lire la trace (quoi, où, pourquoi), NullPointerException, ArrayIndexOutOfBoundsException sur args[0], NumberFormatException, / by zero, Caused by, « impossible de charger la classe principale » |
 
 **Télécharger :** bouton vert « Code » → « Download ZIP », ou `git clone`.
 

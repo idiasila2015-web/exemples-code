@@ -1,0 +1,35 @@
+--- 1. NullPointerException
+Exception in thread "main" java.lang.NullPointerException: Cannot invoke "String.toUpperCase()" because "article" is null
+	at TraceErreurs.cas1NullPointer(TraceErreurs.java:51)
+	at TraceErreurs.main(TraceErreurs.java:23)
+Correction : article introuvable
+--- 2. ArrayIndexOutOfBoundsException (args[0])
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at TraceErreurs.cas2Args(TraceErreurs.java:69)
+	at TraceErreurs.main(TraceErreurs.java:24)
+Correction : fichier utilisé = commandes.txt
+--- 3. NumberFormatException
+Exception in thread "main" java.lang.NumberFormatException: For input string: "12 "
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at TraceErreurs.cas3Nombre(TraceErreurs.java:83)
+	at TraceErreurs.main(TraceErreurs.java:25)
+Correction : "12 " -> 12
+Correction : "3,5" refusé, demander une nouvelle saisie
+Correction : "abc" refusé, demander une nouvelle saisie
+--- 4. ArithmeticException
+Exception in thread "main" java.lang.ArithmeticException: / by zero
+	at TraceErreurs.cas4DivisionParZero(TraceErreurs.java:103)
+	at TraceErreurs.main(TraceErreurs.java:26)
+Correction : aucun client, pas de moyenne
+--- 5. Caused by
+Exception in thread "main" java.lang.IllegalStateException: Commande illisible
+	at TraceErreurs.chargerCommande(TraceErreurs.java:124)
+	at TraceErreurs.cas5CausedBy(TraceErreurs.java:114)
+	at TraceErreurs.main(TraceErreurs.java:27)
+Caused by: java.lang.NumberFormatException: For input string: "quatre"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at TraceErreurs.chargerCommande(TraceErreurs.java:122)  <- 1re ligne de NOTRE code : la vraie origine
