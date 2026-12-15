@@ -38,6 +38,8 @@ sans aucune bibliothèque. Chaque cas provoque une **vraie** exception, affiche 
 - `java.lang.Error: Unresolved compilation problem` (Eclipse) → le code ne compile pas : corrigez d'abord les erreurs
   soulignées en rouge.
 
-**Tutoriel écrit pas à pas :** https://mondo-facto.blogspot.com (article « Java : Exception in thread main »)
+**Tutoriel écrit pas à pas :** sur le blog https://mondo-facto.blogspot.com (libellé Java)
+
+**Vidéo (1 min 27) :** https://youtu.be/GJTalEQlBMs
 
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
