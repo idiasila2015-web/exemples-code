@@ -24,4 +24,6 @@ un module « pourtant installé », et comment installer au bon endroit.
 6. « 'pip' n'est pas reconnu » : `py -m pip install …` (Windows) ou `python -m pip install …`.
 7. Une fonction qui vérifie une liste de modules et affiche la commande d'installation.
 
+**Vidéo :** https://youtu.be/6jdHadavbBI
+
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
