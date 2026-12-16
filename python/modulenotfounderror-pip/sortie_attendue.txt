@@ -1,0 +1,41 @@
+--- 1. L'erreur : importer un module qui n'est pas installé
+ModuleNotFoundError: No module named 'module_exemple_absent'
+-> Python a cherché le module dans tous ses dossiers (sys.path) et ne l'a pas trouvé.
+
+--- 2. Quel Python lance ce script ? (la cause n° 1 du « pourtant je l'ai installé »)
+Programme : python.exe
+Version   : 3.14
+Environnement virtuel (venv) actif : non
+La bonne commande pour installer DANS ce Python :
+   Windows : py -m pip install nom_du_paquet
+   partout : <chemin de sys.executable> -m pip install nom_du_paquet
+
+--- 3. Un module « maison » rangé dans un autre dossier
+Avant : ModuleNotFoundError: No module named 'calculs'
+Après ajout du dossier à sys.path : calculs.ttc(100) = 120.0
+
+--- 4. Le nom à installer n'est pas toujours le nom à importer
+   pip install pillow             ->  import PIL
+   pip install opencv-python      ->  import cv2
+   pip install beautifulsoup4     ->  import bs4
+   pip install scikit-learn       ->  import sklearn
+   pip install pyyaml             ->  import yaml
+   pip install python-dateutil    ->  import dateutil
+-> « pip install PIL » ou « pip install cv2 » ne donnent pas le bon paquet.
+
+--- 5. Piège : un fichier à vous qui porte le nom d'un module
+Erreur obtenue : AttributeError: module 'csv' has no attribute 'reader'
+Après avoir renommé csv.py en mon_csv.py : OK
+
+--- 6. « 'pip' n'est pas reconnu en tant que commande interne » : passer par Python
+pip disponible pour ce Python (python -m pip) : oui
+Commande « pip » seule trouvée dans le PATH   : voir « where pip » (Windows) ou « which pip »
+
+--- 7. Vérifier une liste de modules avant de lancer un programme
+   json                   présent
+   csv                    présent
+   sqlite3                présent
+   module_exemple_absent  ABSENT
+   À installer : py -m pip install module_exemple_absent
+
+Terminé. (Ce script ne modifie rien en dehors de son dossier resultats/.)
