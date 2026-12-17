@@ -1,0 +1,21 @@
+Culture du PC : fr-FR (séparateur décimal « , »)
+
+=== 1. Quatre façons de provoquer l'erreur ===
+A. champ vide : FormatException -> The input string '' was not in a correct format.
+B. décimal dans un int : FormatException -> The input string '2,5' was not in a correct format.
+C. point sur un PC français : FormatException -> The input string '12.50' was not in a correct format.
+D. symbole autour du nombre : FormatException -> The input string '12,50 €' was not in a correct format.
+
+=== 2. Le piège silencieux ===
+double.Parse("12,50", InvariantCulture) = 1250   <- 1250 au lieu de 12,5, sans erreur !
+
+=== 3. Les corrections ===
+1. TryParse     : «  » -> refusé, on affiche « Entrez un nombre entier »
+1. TryParse     : « 3 » -> quantité 3
+1. TryParse     : « 2,5 » -> refusé, on affiche « Entrez un nombre entier »
+1. TryParse     : « abc » -> refusé, on affiche « Entrez un nombre entier »
+2. Invariant    : « 12.50 » -> 12,50 (lu avec InvariantCulture)
+3. fr-FR        : « 12,50 » -> 12,50
+4. Currency     : « 1 234,50 € » -> 1234,50
+5. Trim         : int.TryParse sans Trim -> False, avec Trim -> 42
+Bonus          : écrit « 20.5 », relu 20,5 -> aller-retour sans erreur
