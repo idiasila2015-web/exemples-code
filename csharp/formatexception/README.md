@@ -36,3 +36,5 @@ Langue du message : avec .NET 5 à 9 le message est en anglais (voir `sortie_att
 « Le format de la chaîne d'entrée est incorrect. » vient du .NET Framework installé en français.
 
 Code libre (licence MIT).
+
+**Vidéo :** https://youtu.be/yoBNRIqDCGo
