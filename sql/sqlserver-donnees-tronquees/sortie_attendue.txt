@@ -1,0 +1,31 @@
+--- 0. Import : 5 lignes à copier dans Clients_demo
+--- 1. INSERT ... SELECT de toutes les lignes
+Erreur 2628 : String or binary data would be truncated in table 'tempdb.dbo.Clients_demo', column 'Nom'. Truncated value: 'Boulangerie du '.
+Lignes dans Clients_demo : 0  <- rien n'est passé
+Le paramètre de langue est passé à Français.
+Erreur 2628 : Les données de chaîne ou binaires seraient tronquées dans la table 'tempdb.dbo.Clients_demo', colonne 'Nom'. Valeur tronquée : 'Boulangerie du '.
+Changed language setting to us_english.
+--- 2. Lignes trop longues (taille maximale de la colonne entre crochets)
+Ligne Nom_trop_long CP_trop_long Tel_trop_long
+----- ------------- ------------ -------------
+2 Nom 27 [15]  
+3   Tel 17 [10]
+--- 3. Troncature silencieuse (pas d'erreur !)
+Variable nvarchar(15) : [Boulangerie du ]
+DECLARE varchar sans taille : [A]  <- 1 seul caractère
+CAST(... AS varchar(5)) : [06123]
+--- 4. ALTER COLUMN : Nom passe à nvarchar(60), Telephone à varchar(20)
+--- 5. Nettoyage puis INSERT
+Lignes insérées : 5
+Id Nom CodePostal Telephone
+-- --- ---------- ---------
+4 Atelier Nour [75011] 0612345678
+5 Boulangerie du Centre-Ville [69002] 0478000000
+6 Café Yasmine [13001] 0612345678
+7 Dépôt Karim [01000] 0123456789
+8 Épicerie Lina [06000] 0493000000
+--- 6. LEFT(Nom, 15) : couper exprès, en gardant une trace
+Ligne Nom_coupe Note
+----- --------- ----
+2 Boulangerie du  coupé (27 car.)
+--- Fin : tables de démonstration supprimées
