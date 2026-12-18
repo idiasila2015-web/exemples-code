@@ -56,3 +56,5 @@ et https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.secu
 Données fictives. Code libre (licence MIT).
 
 **Vidéo :** https://youtu.be/BGHe1rjMVHg
+
+**Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/powershell-lexecution-de-scripts-est.html

@@ -27,3 +27,5 @@ un module « pourtant installé », et comment installer au bon endroit.
 **Vidéo :** https://youtu.be/6jdHadavbBI
 
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
+
+**Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/python-corriger-modulenotfounderror-no.html

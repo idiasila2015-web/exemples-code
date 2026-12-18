@@ -37,3 +37,5 @@ version française vient du .NET Framework installé en français.
 Code libre (licence MIT).
 
 **Vidéo :** https://youtu.be/kpv7VeQ7ATQ
+
+**Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/c-nullreferenceexception-la-reference.html

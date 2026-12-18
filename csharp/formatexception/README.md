@@ -38,3 +38,5 @@ Langue du message : avec .NET 5 à 9 le message est en anglais (voir `sortie_att
 Code libre (licence MIT).
 
 **Vidéo :** https://youtu.be/yoBNRIqDCGo
+
+**Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/c-formatexception-le-format-de-la.html

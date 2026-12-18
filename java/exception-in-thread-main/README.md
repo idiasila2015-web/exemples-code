@@ -43,3 +43,5 @@ sans aucune bibliothèque. Chaque cas provoque une **vraie** exception, affiche 
 **Vidéo (1 min 27) :** https://youtu.be/GJTalEQlBMs
 
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
+
+**Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/java-exception-in-thread-main-lire-la.html

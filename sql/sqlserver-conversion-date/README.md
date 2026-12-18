@@ -52,3 +52,5 @@ https://learn.microsoft.com/fr-fr/sql/t-sql/functions/try-convert-transact-sql
 Données fictives. Code libre (licence MIT).
 
 **Vidéo :** https://youtu.be/g_ZR1ju7S6Q
+
+**Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/sql-server-la-conversion-dun-type-de.html

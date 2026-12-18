@@ -27,3 +27,5 @@ d'Excel ou de Windows, et comment le lire sans perdre les accents.
 **Vidéo (1 min 31) :** https://youtu.be/PWp5vsFYYn8
 
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
+
+**Tutoriel écrit pas à pas (explications, pièges, FAQ) :** https://mondo-facto.blogspot.com/2026/12/python-corriger-unicodedecodeerror-utf.html
