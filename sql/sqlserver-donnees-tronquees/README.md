@@ -46,3 +46,5 @@ Documentation officielle : https://learn.microsoft.com/fr-fr/sql/t-sql/statement
 (VERBOSE_TRUNCATION_WARNINGS) et https://learn.microsoft.com/fr-fr/sql/t-sql/data-types/char-and-varchar-transact-sql
 
 Données fictives. Code libre (licence MIT).
+
+**Vidéo :** https://youtu.be/HaGKczIhXtQ
