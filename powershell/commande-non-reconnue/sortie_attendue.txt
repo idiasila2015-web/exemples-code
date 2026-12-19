@@ -1,0 +1,37 @@
+--- 1. Le message complet (ici une faute de frappe : Get-ChildItme au lieu de Get-ChildItem)
+    Le terme « Get-ChildItme » n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct et réessayez.
+  Correction : retrouver le vrai nom avec un joker (ou la touche Tab pour compléter)
+    Get-ChildItem
+
+--- 2. Script du dossier courant lancé sans .\
+    ERREUR : « bonjour.ps1 » n'est pas reconnu  (CommandNotFoundException)
+  Correction : PowerShell ne cherche jamais dans le dossier courant, il faut écrire .\
+    bonjour.ps1 a bien été exécuté
+
+--- 3. Chemin avec des espaces, sans guillemets
+    ERREUR : « .\Mon » n'est pas reconnu  (CommandNotFoundException)
+  Correction : guillemets + opérateur d'appel &  (sans &, PowerShell afficherait juste le texte)
+    rapport.ps1 a bien été exécuté
+
+--- 4. Fonction d'un autre script : lancé normalement, il oublie ses fonctions en se terminant
+    ERREUR : « Dire-Bonjour » n'est pas reconnu  (CommandNotFoundException)
+  Correction : le « dot-sourcing » (un point, un espace, puis le script) garde ses fonctions
+    Dire-Bonjour fonctionne
+  Et une fonction appelée AVANT sa définition dans le même script n'existe pas encore :
+    ERREUR : « Dire-Merci » n'est pas reconnu  (CommandNotFoundException)
+
+--- 5. Commande d'un module qui n'est pas chargé (dossier hors de $env:PSModulePath)
+    ERREUR : « Get-Salutation » n'est pas reconnu  (CommandNotFoundException)
+  Correction : Import-Module (ou installer le module dans un dossier de $env:PSModulePath)
+    Get-Salutation vient du module MonModule
+
+--- 6. Programme installé mais absent du PATH (node, git, python… après une installation)
+  Get-Command outil -ErrorAction SilentlyContinue -> False
+    ERREUR : « outil » n'est pas reconnu  (CommandNotFoundException)
+  Correction pour cette fenêtre : ajouter le dossier au PATH de la session
+  Get-Command outil -ErrorAction SilentlyContinue -> True
+    outil.cmd : OK (trouve grace au PATH)
+  Après une installation : fermer et rouvrir PowerShell, ou recharger le PATH enregistré :
+    $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')
+
+Terminé. Rien n'a été modifié sur le PC (bac_a_sable\ peut être supprimé).
