@@ -59,3 +59,5 @@ https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.core/ab
 https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.core/about/about_environment_variables
 
 Données fictives. Code libre (licence MIT).
+
+**Vidéo :** https://youtu.be/-hftKLq1H6s
