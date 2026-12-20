@@ -29,4 +29,6 @@ il faut trouver **pourquoi** `x` vaut `None`.
 6. Une recherche qui ne trouve rien (comme `find()` de BeautifulSoup) → tester avant d'utiliser.
 7. Les cousines : `'NoneType' object has no attribute`, `is not iterable`, `has no len()` : même cause.
 
+**Vidéo :** https://youtu.be/6j9egx52Pqo
+
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
