@@ -1,0 +1,41 @@
+
+--- 1. L'erreur : des crochets après None
+TypeError: 'NoneType' object is not subscriptable
+   premier = panier[0]
+   ~~~~~~^^^
+-> « subscriptable » = qu'on peut indexer avec [ ]. None ne l'est pas.
+-> Le problème n'est PAS les crochets : c'est que la variable vaut None. Cherchez d'où elle vient.
+
+--- 2. Une fonction qui oublie le return
+   client trouvé : Amine Exemple
+   TypeError: 'NoneType' object is not subscriptable
+Corrigé : ville = Lyon
+
+--- 3. liste = liste.sort() : sort() renvoie None
+TypeError: 'NoneType' object is not subscriptable
+Corrigé (sort sans =)  : [8, 10, 12, 15] -> plus petite note : 8
+Corrigé (sorted)       : [8, 10, 12, 15] -> plus petite note : 8
+-> Même piège avec append(), reverse(), insert(), update(), random.shuffle() : ils renvoient None.
+
+--- 4. dict.get() renvoie None si la clé n'existe pas
+TypeError: 'NoneType' object is not subscriptable
+Corrigé (valeur par défaut) : hote = localhost
+Corrigé (test is None)      : la section « base » manque dans la configuration
+
+--- 5. re.match() renvoie None si le motif n'est pas trouvé
+TypeError: 'NoneType' object is not subscriptable
+Corrigé (search + test) : code postal = 69001
+
+--- 6. Une recherche qui ne trouve rien
+   P20 : prix = 12.5
+   P99 : TypeError: 'NoneType' object is not subscriptable
+Corrigé : P20 -> Souris à 12.5 €
+Corrigé : P99 introuvable, on continue sans planter
+
+--- 7. Les cousines : même cause (une valeur None), même correction
+   rien[0]         -> TypeError: 'NoneType' object is not subscriptable
+   rien.upper()    -> AttributeError: 'NoneType' object has no attribute 'upper'
+   for x in rien   -> TypeError: 'NoneType' object is not iterable
+   len(rien)       -> TypeError: object of type 'NoneType' has no len()
+-> Toujours : afficher la variable (print(repr(x))) juste avant la ligne, remonter à l'endroit
+   où elle reçoit None, puis corriger (return oublié, valeur par défaut, test « is None »).
