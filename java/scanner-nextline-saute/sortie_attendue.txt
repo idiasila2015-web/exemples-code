@@ -1,0 +1,30 @@
+--- 1. Le piège : nextInt() puis nextLine()
+Âge ? 25
+Nom ? ""
+Résultat : âge = 25, nom = ""  <- le nom a été « sauté »
+--- 2. Pourquoi : nextInt() ne lit pas la touche Entrée
+nextInt()  a lu   : 25
+nextLine() lit    : ""  (ce qui restait après 25 sur la ligne)
+nextLine() suivant: "Sara Benali"
+--- 3. Solution 1 : un nextLine() en plus après nextInt()
+âge = 25, nom = "Sara Benali"
+--- 4. Solution 2 (recommandée) : tout lire avec nextLine(), puis convertir
+âge = 25, nom = "Sara Benali"
+--- 5. Saisie invalide : InputMismatchException et boucle infinie
+nextInt() sur "douze" : InputMismatchException
+encore dans le tampon : "douze"
+Quantité ? "douze"
+  -> ce n'est pas un nombre entier, recommencez
+Quantité ? ""
+  -> ce n'est pas un nombre entier, recommencez
+Quantité ? "12"
+quantité = 12
+--- 6. Nombres à virgule : nextDouble() dépend de la langue
+Locale.FRANCE, "12,5" : 12.5
+Locale.FRANCE, "12.5" : InputMismatchException
+Locale.ROOT,   "12.5" : 12.5
+replace(',', '.')      : 12.5
+--- 7. Un seul Scanner pour tout le programme
+1er Scanner lit : "Sara"
+2e Scanner      : NoSuchElementException (No line found)
+1er Scanner lit : "Tunis"  (il avait déjà tout mis en mémoire)
