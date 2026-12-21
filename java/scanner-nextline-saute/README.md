@@ -32,4 +32,6 @@ ligne et renvoie `""`.
 6. `nextDouble()` dépend de la langue du PC (`12,5` ou `12.5`) : `useLocale`, `replace(',', '.')`.
 7. Un seul `Scanner` pour tout le programme (`NoSuchElementException: No line found`), ne pas fermer `System.in`.
 
+**Vidéo :** https://youtu.be/TQg7PM1K1Ic
+
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
