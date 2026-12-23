@@ -1,0 +1,22 @@
+notes.Length = 4 -> indices valides : 0 à 3
+
+=== 1. Quatre façons de provoquer l'erreur ===
+A. boucle i <= Length : IndexOutOfRangeException
+   -> Index was outside the bounds of the array.
+B. dernière case = notes[Length] : IndexOutOfRangeException
+   -> Index was outside the bounds of the array.
+C. Split avec une colonne manquante : IndexOutOfRangeException
+   -> Index was outside the bounds of the array.
+D. List vide : ArgumentOutOfRangeException
+   -> Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')
+
+=== 2. Les corrections ===
+1. for (i < Length)        : somme = 53
+2. foreach                 : somme = 53
+3. dernière case           : notes[Length - 1] = 17, notes[^1] = 17
+4. Yanis Martin : 14
+4. ligne ignorée (colonnes : 2/3) : « Durand;Lina »
+4. Sami Petit : 11
+5. Count > 0 ?             : (liste vide)
+5. FirstOrDefault()        : (null)
+5. ElementAtOrDefault(7)   : 0   <- 0 par défaut pour un int, pas d'erreur
