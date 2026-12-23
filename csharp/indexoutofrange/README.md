@@ -32,3 +32,5 @@ Langue du message : avec .NET 5 à 9 le message est en anglais (voir `sortie_att
 « L'index se trouve en dehors des limites du tableau. » vient du .NET Framework installé en français.
 
 Code libre (licence MIT).
+
+**Vidéo :** https://youtu.be/QblLCYs47xc
