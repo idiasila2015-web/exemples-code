@@ -1,0 +1,45 @@
+Changed language setting to us_english.
+--- 1. INSERT ... SELECT des 4 lignes importées
+Erreur 2627 : Violation of PRIMARY KEY constraint 'PK_Clients_demo'. Cannot insert duplicate key in object 'dbo.Clients_demo'. The duplicate key value is (C002).
+Lignes dans Clients_demo : 2  <- rien n'est ajouté
+Le paramètre de langue est passé à Français.
+Erreur 2627 : Violation de la contrainte PRIMARY KEY « PK_Clients_demo ». Impossible d'insérer une clé en double dans l'objet « dbo.Clients_demo ». Valeur de clé dupliquée : (C001).
+Changed language setting to us_english.
+--- 2. Code nouveau, mais e-mail déjà pris
+Erreur 2601 : Cannot insert duplicate key row in object 'dbo.Clients_demo' with unique index 'UX_Clients_demo_Email'. The duplicate key value is (nour@exemple.test).
+--- 3a. Clés du fichier déjà présentes dans la table
+Ligne Code Nom_en_base Nom_importe
+----- ---- ----------- -----------
+1 C002 Café Yasmine Café Yasmine & Fils
+--- 3b. Clés répétées dans le fichier
+Code Nb Premiere Derniere
+---- -- -------- --------
+C003 2 2 3
+--- 4. NOT EXISTS + ROW_NUMBER (essai, puis annulé)
+Lignes ajoutées : 2
+Code Nom
+---- ---
+C001 Atelier Nour
+C002 Café Yasmine
+C003 Dépôt Karim SARL
+C004 Épicerie Lina
+--- 5. UPDATE puis INSERT dans une transaction
+Mises à jour : 1
+Ajouts : 2
+Code Nom Email
+---- --- -----
+C001 Atelier Nour nour@exemple.test
+C002 Café Yasmine & Fils contact@yasmine.test
+C003 Dépôt Karim SARL karim@exemple.test
+C004 Épicerie Lina lina@exemple.test
+--- 6. Compteur IDENTITY en retard
+Erreur 2627 : Violation of PRIMARY KEY constraint 'PK_Commandes_demo'. Cannot insert duplicate key in object 'dbo.Commandes_demo'. The duplicate key value is (2).
+Id Libelle
+-- -------
+1 Commande A
+2 Commande B
+3 Commande C
+4 Commande D
+--- 7. TRY ... CATCH sur 2627 et 2601
+Ce client existe déjà : rien n'a été ajouté.
+--- Fin : tables de démonstration supprimées
