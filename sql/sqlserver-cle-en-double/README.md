@@ -38,3 +38,5 @@ lancez-le dans une base de test (`lancer.bat` utilise `tempdb`).
 Documentation officielle : https://learn.microsoft.com/fr-fr/sql/t-sql/database-console-commands/dbcc-checkident-transact-sql
 
 Données fictives. Code libre (licence MIT).
+
+**Vidéo :** https://youtu.be/fss3kaJ5QE0
