@@ -1,0 +1,54 @@
+
+--- 1. On a écrit .class après le nom
+bac_a_sable> java Bonjour.class
+   Erreur : impossible de trouver ou de charger la classe principale Bonjour.class
+   Causé par : java.lang.ClassNotFoundException: Bonjour.class
+bac_a_sable> java Bonjour
+   Bonjour, le programme est lancé !
+
+--- 2. La classe est dans un package
+bac_a_sable/com/exemple> java Facture
+   Erreur : impossible de trouver ou de charger la classe principale Facture
+   Causé par : java.lang.NoClassDefFoundError: Facture (wrong name: com/exemple/Facture)
+bac_a_sable> java com.exemple.Facture
+   Facture F-001 (exemple fictif) : total 120,00 €
+
+--- 3. Les .class sont dans un autre dossier
+bac_a_sable> javac -encoding UTF-8 -d sortie com/exemple/Facture.java
+bac_a_sable/ailleurs> java com.exemple.Facture
+   Erreur : impossible de trouver ou de charger la classe principale com.exemple.Facture
+   Causé par : java.lang.ClassNotFoundException: com.exemple.Facture
+bac_a_sable/ailleurs> java -cp ../sortie com.exemple.Facture
+   Facture F-001 (exemple fictif) : total 120,00 €
+
+--- 4. -cp avec une bibliothèque : le point oublié
+bac_a_sable> java -cp lib/outils.jar Caisse
+   Erreur : impossible de trouver ou de charger la classe principale Caisse
+   Causé par : java.lang.ClassNotFoundException: Caisse
+bac_a_sable> java -cp ".;lib/outils.jar" Caisse
+   100 HT = 120 TTC
+
+--- 5. Un espace dans le chemin, sans guillemets
+bac_a_sable> java -cp Mes projets Bonjour
+   Erreur : impossible de trouver ou de charger la classe principale projets
+   Causé par : java.lang.ClassNotFoundException: projets
+bac_a_sable> java -cp "Mes projets" Bonjour
+   Bonjour, le programme est lancé !
+
+--- 6. java -jar : le jar ne dit pas quelle classe lancer
+bac_a_sable> jar --create --file app.jar -C sortie .
+bac_a_sable> java -jar app.jar
+   aucun attribut manifest principal dans app.jar
+bac_a_sable> jar --create --file app.jar --main-class com.exemple.Facture -C sortie .
+bac_a_sable> java -jar app.jar
+   Facture F-001 (exemple fictif) : total 120,00 €
+
+--- 7. La cousine : la classe est trouvée, mais sans main
+bac_a_sable> java SansMain
+   Erreur : la méthode principale est introuvable dans la classe SansMain, définissez la méthode principale comme suit :
+      public static void main(String[] args)
+   ou une classe d'applications JavaFX doit étendre javafx.application.Application
+
+-> Réflexe : lire le nom APRÈS « classe principale ». C'est ce que java a cherché.
+   Ce n'est pas le nom de votre classe ? La commande est mal écrite (cas 1, 5).
+   C'est le bon nom ? Java ne cherche pas au bon endroit (cas 2, 3, 4).
