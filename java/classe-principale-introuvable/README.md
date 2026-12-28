@@ -27,4 +27,6 @@ Tout se passe dans le dossier `bac_a_sable`, que vous pouvez supprimer ensuite.
 6. `aucun attribut manifest principal dans app.jar` → créer le jar avec `--main-class`.
 7. `la méthode principale est introuvable` → il manque `public static void main(String[] args)`.
 
+**Vidéo :** https://youtu.be/oNwFUmO1n6Q
+
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
