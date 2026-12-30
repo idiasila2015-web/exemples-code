@@ -27,4 +27,6 @@ Vos propres dépôts et votre configuration Git ne sont jamais touchés.
 
 Un commit effacé par erreur se retrouve avec `git reflog`, puis `git reset --hard "HEAD@{1}"`.
 
+**Vidéo :** https://youtu.be/0CpH4kDvSNE
+
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
