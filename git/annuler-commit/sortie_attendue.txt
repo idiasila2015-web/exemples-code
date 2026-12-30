@@ -1,0 +1,70 @@
+
+--- 1. Message rate ou fichier oublie : commit --amend
+$ git add style.css
+$ git commit -q --amend -m "Contact et style"
+$ git log --oneline
+7448385 Contact et style
+91dceeb Page d'accueil
+$ git show --name-only --format=%s
+Contact et style
+
+page.txt
+style.css
+
+--- 2. Annuler le commit, garder le travail : reset --soft
+$ git reset --soft HEAD~1
+$ git log --oneline
+91dceeb Page d'accueil
+$ git status --short
+M  page.txt
+
+--- 3. Pareil, mais refaire le git add : reset
+$ git reset HEAD~1
+Unstaged changes after reset:
+M	page.txt
+$ git status --short
+ M page.txt
+$ cat page.txt
+Bonjour
+Contact
+
+--- 4. Tout jeter : reset --hard, et le filet de secours
+$ git reset --hard HEAD~1
+HEAD is now at 91dceeb Page d'accueil
+$ cat page.txt
+Bonjour
+$ git reflog
+91dceeb HEAD@{0}: reset: moving to HEAD~1
+c34651b HEAD@{1}: commit: Ajout du contact
+91dceeb HEAD@{2}: commit (initial): Page d'accueil
+$ git reset --hard "HEAD@{1}"
+HEAD is now at c34651b Ajout du contact
+$ cat page.txt
+Bonjour
+Contact
+
+--- 5. Commit deja envoye (push) : revert
+$ git revert --no-edit HEAD
+[main 6385822] Revert "Ajout du contact"
+ Date: Thu Jan 15 10:00:00 2026 +0000
+ 1 file changed, 1 deletion(-)
+$ git log --oneline
+6385822 Revert "Ajout du contact"
+c34651b Ajout du contact
+91dceeb Page d'accueil
+$ cat page.txt
+Bonjour
+$ git push -q
+$ git status -sb
+## main...origin/main
+
+--- 6. Commit fait sur la mauvaise branche
+$ git branch contact
+$ git reset -q --hard HEAD~1
+$ git log --oneline main
+91dceeb Page d'accueil
+$ git log --oneline contact
+c34651b Ajout du contact
+91dceeb Page d'accueil
+$ git switch contact
+Switched to branch 'contact'
