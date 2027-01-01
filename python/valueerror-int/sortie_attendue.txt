@@ -1,0 +1,42 @@
+
+--- 1. Un nombre à virgule donné à int()
+   int('42') = 42
+   int('  42 ') = 42
+   ValueError: invalid literal for int() with base 10: '12.5'
+Corrigé (float)      : 12.5
+Corrigé (int(float)) : 12 -> int() coupe la partie décimale, sans arrondir
+
+--- 2. Un texte vide
+   ValueError: invalid literal for int() with base 10: ''
+Corrigé (vide -> 0) : 0
+
+--- 3. La virgule française
+   ValueError: could not convert string to float: '12,5'
+Corrigé (replace) : 12.5
+Corrigé (argent)  : 12.50 -> Decimal garde les centimes exacts
+
+--- 4. Espaces de milliers et symbole €
+   ValueError: invalid literal for int() with base 10: '1 250 €'
+   ValueError: invalid literal for int() with base 10: '1\xa0250'
+Corrigé : '1 250 €' -> 1250
+Corrigé : '1\xa0250' -> 1250
+Corrigé : '1\u202f250,50 €' -> 1250.50
+Corrigé : '-3,5' -> -3.5
+
+--- 5. L'en-tête d'un fichier CSV
+   ValueError: invalid literal for int() with base 10: 'quantite'
+Corrigé (DictReader) : total = 14
+
+--- 6. Une saisie au clavier
+   Votre âge ? vingt
+   -> Entrez un nombre entier, par exemple 20.
+   Votre âge ? 
+   -> Entrez un nombre entier, par exemple 20.
+   Votre âge ? 20
+Corrigé : âge = 20
+
+--- 7. Le piège de isdigit()
+   '20'  isdigit() = True   int() = 20
+   '-5'  isdigit() = False  int() = -5
+   '²'   isdigit() = True   int() = ValueError
+-> isdigit() refuse -5 et accepte ² : try / except ValueError est plus fiable.
