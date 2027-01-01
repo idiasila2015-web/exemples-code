@@ -28,4 +28,6 @@ Le texte affiché à la fin du message, entre apostrophes, n'est pas un nombre e
 6. Une saisie au clavier → boucle `while True` + `try / except ValueError`.
 7. Le piège : `isdigit()` refuse `-5` et accepte `²`.
 
+**Vidéo :** https://youtu.be/17lFgy0jYoM
+
 Données fictives. Code libre (licence MIT). Blog : https://mondo-facto.blogspot.com
